@@ -8,7 +8,7 @@ const retry = document.getElementById('retry');
 async function connect() {
   retry.hidden = true;
   openApp.hidden = true;
-  status.textContent = 'Opening the practice...';
+  status.textContent = 'Открываем тренировку…';
   try {
     const options = { cache: 'no-store', credentials: 'omit', signal: AbortSignal.timeout(15_000) };
     const response = await fetch(`${currentAddress}?t=${Date.now()}`, options);
@@ -21,7 +21,7 @@ async function connect() {
     openApp.hidden = false;
     location.replace(address);
   } catch {
-    status.textContent = 'The practice is unavailable right now. Try again later.';
+    status.textContent = 'Тренировка пока недоступна. Попробуй позже.';
     retry.hidden = false;
   }
 }
