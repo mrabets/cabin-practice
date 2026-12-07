@@ -1,0 +1,46 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #222;
+  background: #faf9f7;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1.25rem;
+}
+
+main {
+  max-width: 35rem;
+  margin: 8vh auto;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  line-height: 1.2;
+}
+
+p {
+  line-height: 1.6;
+}
+
+a, button {
+  font: inherit;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 0.7rem 1rem;
+  color: white;
+  background: #a74100;
+  border: 0;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.hint {
+  margin-top: 2rem;
+  color: #56534f;
+}
+
+[hidden] {
+  display: none;
+}
